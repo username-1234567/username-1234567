@@ -20,15 +20,19 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=username-1234567&show_icons=true&theme=sunset&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=username-1234567&layout=compact&theme=sunset&hide_border=true" />
-</p>
-
-### 🏔️ 3D Contribution Graph
-<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-view.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg" />
-    <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D Contribution Graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/gruvbox/3-stats.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/solarized/3-stats.svg" />
+    <img width="32%" src="./profile-summary-card-output/solarized/3-stats.svg" alt="Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/gruvbox/1-repos-per-language.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/solarized/1-repos-per-language.svg" />
+    <img width="32%" src="./profile-summary-card-output/solarized/1-repos-per-language.svg" alt="Repos per Language" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/gruvbox/4-productive-time.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/solarized/4-productive-time.svg" />
+    <img width="32%" src="./profile-summary-card-output/solarized/4-productive-time.svg" alt="Productive Time" />
   </picture>
 </p>
