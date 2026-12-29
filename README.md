@@ -1,6 +1,6 @@
 <!-- 顶部渐变波浪 Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E85D4A,50:F4A261,100:FFD166&height=180&section=header&text=Hi%2C%20I'm%20yoimiya&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=%E7%83%9F%E8%8A%B1%E6%98%93%E5%86%B7%E2%80%A6%E2%80%A6&descAlignY=62" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C94038,50:E06B47,100:F2994A&height=210&section=header&text=Hi%2C%20I'm%20yoimiya&fontSize=44&fontColor=ffffff&fontAlignY=33&desc=%E7%83%9F%E8%8A%B1%E6%98%93%E5%86%B7%E2%80%A6%E2%80%A6&descSize=18&descAlignY=53" width="100%" />
 </p>
 
 <!-- 动态打字机标语 -->
